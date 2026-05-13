@@ -1,2 +1,1 @@
-
-*Built by [Plinko Labs](https://github.com/NotKisoMomo)*
+*ArTex is in beta*
