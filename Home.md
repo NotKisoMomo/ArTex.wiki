@@ -25,4 +25,4 @@ Welcome to the ArTex wiki. ArTex is a full-stack game framework for Roblox -- it
 
 ---
 
-*Built by [Ternary Productions](https://github.com/NotKisoMomo)*
+*Built by [Plinko Labs](https://github.com/Plinko-Labs)*
