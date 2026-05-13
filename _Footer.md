@@ -1,1 +1,0 @@
-*ArTex is in beta*
