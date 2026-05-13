@@ -33,8 +33,7 @@ ReplicatedStorage
 ServerStorage
 └── Modules
     ├── Services
-    ├── Managers
-    └── Network
+    └── Managers
 ```
 
 ---
