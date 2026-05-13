@@ -4,23 +4,8 @@
 
 ## Installation
 
-Place the `ArTex` folder into `ReplicatedStorage`. Drop `Fabrik` and `Schema` as direct children of the `ArTex` ModuleScript -- they are detected automatically at runtime and pre-wired into every module's ctx.
-
-```
-ReplicatedStorage
-└── ArTex
-    ├── Registry
-    ├── Lifecycle
-    ├── Cache
-    ├── Context
-    ├── Middleware
-    ├── Diagnostics
-    ├── Types
-    ├── Fabrik        ← drop here
-    └── Schema        ← drop here
-```
-
-Require ArTex from your server and client entry scripts:
+Place the `ArTex` into `ReplicatedStorage or `Any` shared context (preferably `ReplicatedStorage`).
+Then `require` ArTex from your server and client entry scripts:
 
 ```lua
 local ArTex = require(game:GetService("ReplicatedStorage").ArTex)
