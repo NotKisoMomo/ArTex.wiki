@@ -4,7 +4,7 @@
 
 ## Installation
 
-Place the `ArTex` into `ReplicatedStorage or `Any` shared context (preferably `ReplicatedStorage`).
+Place the `ArTex` into `ReplicatedStorage` or `Any` shared context (preferably `ReplicatedStorage`).
 Then `require` ArTex from your server and client entry scripts:
 
 ```lua
