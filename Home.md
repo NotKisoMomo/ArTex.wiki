@@ -26,5 +26,3 @@ Welcome to the ArTex wiki. ArTex is a full-stack game framework for Roblox -- it
 | [Migration](Migration) | Moving from Knit or Nevermore to ArTex |
 
 ---
-
-*Built by [Plinko Labs](https://github.com/NotKisoMomo)*
