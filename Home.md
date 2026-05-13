@@ -1,6 +1,5 @@
 # ArTex Wiki
-
-<div align="center">
+<div align="left">
 
 [![Get Latest](https://img.shields.io/badge/%E2%86%93%20Get%20Latest-6C3EF4?style=for-the-badge)](https://github.com/NotKisoMomo/ArTex/releases/latest)
 
